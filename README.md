@@ -1,4 +1,4 @@
-<a href="https://runlisa.ch"><img src="https://raw.githubusercontent.com/runlisa/.github/main/profile/banner.jpg" alt="runlisa: Microsoft 365 governance, built by M365 engineers. Still guessing your M365 posture? Know it, continuously." width="100%"></a>
+<a href="https://runlisa.ch"><img src="runlisa-banner.png" alt="runlisa: Microsoft 365 governance, built by M365 engineers. Still guessing your M365 posture? Know it, continuously." width="100%"></a>
 
 ### About
 
