@@ -31,7 +31,7 @@ Based in Allschwil, Switzerland.
 ![Product strategy](https://img.shields.io/badge/Product%20strategy-1f2937) ![Pricing](https://img.shields.io/badge/Pricing-1f2937) ![Go--to--market](https://img.shields.io/badge/Go--to--market-1f2937) ![Partnerships](https://img.shields.io/badge/Partnerships%20%26%20MSPs-1f2937)
 
 **Governance & compliance**
-![ISMS](https://img.shields.io/badge/ISMS%20based%20on-ISO%2FIEC%2027001-2F5597) ![nDSG](https://img.shields.io/badge/nDSG-2F5597) ![GDPR](https://img.shields.io/badge/GDPR-2F5597) ![Process design](https://img.shields.io/badge/Process%20design-2F5597)
+![ISMS](https://img.shields.io/badge/ISMS%20based%20on-ISO%2FIEC%2027001-2F5597) ![nDSG](https://img.shields.io/badge/nDSG-2F5597) ![GDPR](https://img.shields.io/badge/GDPR-2F5597) ![Process design](https://img.shields.io/badge/Process%20design-2F5597) ![IT vendor management](https://img.shields.io/badge/IT%20vendor%20management-2F5597)
 
 **Brand & design**
 ![Brand](https://img.shields.io/badge/Brand-8398ef) ![UX](https://img.shields.io/badge/UX%20%26%20UI-8398ef) ![Website](https://img.shields.io/badge/Website-8398ef)
