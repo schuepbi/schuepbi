@@ -41,4 +41,4 @@ Based in Allschwil, Switzerland.
 
 Most of my work is in private repositories.
 
-[![runlisa.ch](https://img.shields.io/badge/runlisa.ch-0a0a0a?style=for-the-badge)](https://runlisa.ch)
+[![runlisa.ch](https://img.shields.io/badge/runlisa.ch-0a0a0a)](https://runlisa.ch)
